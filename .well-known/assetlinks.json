@@ -6,6 +6,20 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.xerus.bijli",
+      "sha256_cert_fingerprints": [
+        "C0:85:08:17:A8:42:2C:0A:76:7A:BC:3F:A8:49:5B:F6:95:2E:2E:90:F6:42:34:78:96:DD:E3:86:78:C4:0F:72",
+        "4C:9B:8B:70:2E:85:7C:18:05:F6:0F:5B:09:73:39:7B:CF:95:D4:E4:7D:71:5E:DB:0D:42:A2:42:66:57:27:D4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.xerus.shmry.debug",
       "sha256_cert_fingerprints": [
         "8E:77:E4:C4:47:8C:EF:4D:AE:C0:8B:81:13:3A:50:81:30:C5:FA:0A:7F:4A:21:67:1C:79:1B:53:F8:0F:FC:63"
