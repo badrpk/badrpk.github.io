@@ -20,6 +20,21 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.xerus.sakina",
+      "sha256_cert_fingerprints": [
+        "10:96:95:8D:2A:25:86:8B:2A:B2:30:14:1D:D7:7F:4C:52:41:26:F7:BC:70:F4:F0:B5:D1:15:19:7B:C5:9C:77",
+        "49:69:48:5A:EA:EB:E8:85:EE:D5:57:3C:65:93:6A:D3:03:A6:DE:0B:12:B6:D8:E8:2E:AB:43:FD:BA:16:DA:78",
+        "E1:F3:D2:7F:F1:4C:87:DD:25:51:97:9F:EB:CB:13:12:CC:D1:3F:51:CD:24:28:D3:B9:C3:8C:E6:86:F8:9D:DB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.xerus.shmry.debug",
       "sha256_cert_fingerprints": [
         "8E:77:E4:C4:47:8C:EF:4D:AE:C0:8B:81:13:3A:50:81:30:C5:FA:0A:7F:4A:21:67:1C:79:1B:53:F8:0F:FC:63"
