@@ -81,5 +81,20 @@
         "8E:77:E4:C4:47:8C:EF:4D:AE:C0:8B:81:13:3A:50:81:30:C5:FA:0A:7F:4A:21:67:1C:79:1B:53:F8:0F:FC:63"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.xerus.nifdu",
+      "sha256_cert_fingerprints": [
+        "E3:5B:E6:98:7A:12:C9:62:03:E7:34:1C:79:9B:39:B0:FC:F9:4D:82:28:1E:EA:2A:E2:CE:66:71:3F:EC:45:5B",
+        "42:DC:C7:0F:6B:67:97:29:95:77:41:E4:62:9F:EE:3E:14:A5:BA:0C:9F:6F:41:B6:7D:09:20:81:8F:16:D8:23",
+        "42:55:7E:84:CC:FF:34:42:7F:DF:AF:1F:79:14:B8:05:03:F6:8A:B5:B4:EC:7F:17:8B:99:E5:E9:39:52:DE:4C"
+      ]
+    }
   }
 ]
