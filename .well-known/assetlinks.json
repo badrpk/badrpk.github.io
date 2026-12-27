@@ -6,6 +6,32 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.inceptorytech.xerus",
+      "sha256_cert_fingerprints": [
+        "F1:47:EA:B0:9D:51:F9:6D:67:52:AF:17:07:EE:B8:81:3C:40:FF:B0:61:6B:99:D2:95:FB:D6:98:FA:6F:2D:19"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.inceptorytech.xerus_delivery",
+      "sha256_cert_fingerprints": [
+        "39:B4:63:FC:C3:EF:B4:73:75:84:21:50:55:E9:A0:9A:A5:39:67:7B:4A:27:E3:E7:29:54:A9:6C:B6:89:19:B6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.xerus.bijli",
       "sha256_cert_fingerprints": [
         "C0:85:08:17:A8:42:2C:0A:76:7A:BC:3F:A8:49:5B:F6:95:2E:2E:90:F6:42:34:78:96:DD:E3:86:78:C4:0F:72",
